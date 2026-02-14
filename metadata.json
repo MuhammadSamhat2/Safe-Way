@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of דרך בטוחה - Safe Way",
+  "description": "אפליקציה לניהול ובטיחות תלמידים בטיולים בית-ספריים באמצעות ניטור צמידים חכמים והתראות בזמן אמת.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
